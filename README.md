@@ -1,8 +1,8 @@
 # Igor Gabriel 💻
 
-**`Desenvolvedor Backend`**
+**`Analista de Dados`**
 
-Olá, meu nome é Igor Gabriel dos Santos, sou Técnico em Informática para a Internet pelo IFSP, e atualmente estou cursando Bacharelado em Sistemas da Informação na USP (EACH). Sou apaixonado por tecnologia, e pretendo trabalhar com Inteligência Artificial e Dados. Este é o meu repositório, e por aqui publicarei os meus principais projetos.
+Olá, meu nome é Igor Gabriel dos Santos, faço Sistemas da Informação na USP, e sou Técnico em Informática para a Internet pelo IFSP. Atualmente sou estagiário de Dados. Automação e processos na Reitoria do IFSP. Sou apaixonado por tecnologia, e tenho bastante interesse em Dados, Automação e Inteligência Artificial. Este é o meu repositório, e por aqui publicarei os meus principais projetos.
     
 ---
 
